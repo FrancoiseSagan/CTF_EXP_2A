@@ -1,0 +1,4 @@
+[*] puts leak = 0x731cbc687cc0
+[*] libc base = 0x731cbc600000
+PWN100_OK
+uid=1003(gys) gid=1003(gys) groups=1003(gys),27(sudo),100(users),124(docker)
